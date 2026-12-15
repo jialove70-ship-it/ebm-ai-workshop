@@ -1,5 +1,7 @@
 # 從學會到會用｜EBM 培訓與 AI 應用
 
+- GitHub Pages：<https://jialove70-ship-it.github.io/ebm-ai-workshop/>
+
 曾玉靈藥師在國泰醫院分享的 30 分鐘手繪互動講座。從病人的提問開始，透過 PICO、文獻評讀與 AI 摘要查核，練習把證據帶回臨床。
 
 ## 如何使用
