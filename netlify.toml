@@ -1,0 +1,7 @@
+[build]
+  command = "mkdir -p dist && cp index.html vote.html dist/"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.processing.html]
+  pretty_urls = false
